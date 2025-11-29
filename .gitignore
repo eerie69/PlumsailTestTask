@@ -1,0 +1,30 @@
+# C# Backend
+server/bin/
+server/obj/
+*.user
+*.suo
+*.vs/
+.vs/
+appsettings.Development.json
+
+# Frontend (уже есть в web/.gitignore, но для надежности)
+web/node_modules/
+web/dist/
+web/build/
+
+# NuGet
+**/packages/
+*.nupkg
+.nuget/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
